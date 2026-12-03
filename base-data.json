@@ -1,0 +1,885 @@
+{
+  "updated": "2026-12-03",
+  "standingsUpdated": "2026-11-29 18:15",
+  "news": [
+    {
+      "id": "n1",
+      "date": "2026-12-03",
+      "category": "チーム",
+      "title": "藤井陽也の負傷に関する発表",
+      "summary": "クラブが藤井陽也のけがについて公表。詳細は公式発表を確認してください。",
+      "source": "クラブ公式",
+      "url": "https://nagoya-grampus.jp/"
+    },
+    {
+      "id": "n2",
+      "date": "2026-12-03",
+      "category": "チケット",
+      "title": "FC岐阜戦のチケット販売情報",
+      "summary": "2027年1月30日のウインターブレイクマッチについて販売概要が発表されました。",
+      "source": "クラブ公式",
+      "url": "https://nagoya-grampus.jp/"
+    },
+    {
+      "id": "n3",
+      "date": "2026-12-03",
+      "category": "イベント",
+      "title": "水戸戦の参加型イベント",
+      "summary": "12月13日のホームゲームに向け、アクティビティの参加者募集が始まりました。",
+      "source": "クラブ公式",
+      "url": "https://nagoya-grampus.jp/"
+    },
+    {
+      "id": "n4",
+      "date": "2026-12-02",
+      "category": "試合",
+      "title": "浦和とのアウェイ戦に向けた案内",
+      "summary": "12月5日、埼玉スタジアム2002でJ1第18節を開催予定。",
+      "source": "クラブ公式",
+      "url": "https://nagoya-grampus.jp/"
+    },
+    {
+      "id": "n5",
+      "date": "2026-12-01",
+      "category": "試合",
+      "title": "冬季中断期間にFC岐阜と対戦",
+      "summary": "2027年1月30日にホットスタッフ名岐カップが開催予定です。",
+      "source": "クラブ公式",
+      "url": "https://nagoya-grampus.jp/"
+    },
+    {
+      "id": "n6",
+      "date": "2026-11-29",
+      "category": "試合",
+      "title": "福岡戦は1–0で勝利",
+      "summary": "J1第17節、名古屋はホームで福岡に1–0で勝利しました。",
+      "source": "Jリーグ公式",
+      "url": "https://www.jleague.jp/"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "j1",
+      "competition": "J1",
+      "round": "第1節",
+      "date": "2026-08-08",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "清水エスパルス",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j2",
+      "competition": "J1",
+      "round": "第2節",
+      "date": "2026-08-15",
+      "endDate": null,
+      "time": "18:00",
+      "opponent": "鹿島アントラーズ",
+      "home": false,
+      "venue": "メルカリスタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j3",
+      "competition": "J1",
+      "round": "第3節",
+      "date": "2026-08-22",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "ガンバ大阪",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j4",
+      "competition": "J1",
+      "round": "第4節",
+      "date": "2026-08-29",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "ファジアーノ岡山",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j5",
+      "competition": "J1",
+      "round": "第5節",
+      "date": "2026-09-02",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "サンフレッチェ広島",
+      "home": false,
+      "venue": "エディオンピースウイング広島",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j6",
+      "competition": "J1",
+      "round": "第6節",
+      "date": "2026-09-06",
+      "endDate": null,
+      "time": "18:00",
+      "opponent": "FC町田ゼルビア",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j7",
+      "competition": "J1",
+      "round": "第7節",
+      "date": "2026-09-12",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "V・ファーレン長崎",
+      "home": false,
+      "venue": "PEACE STADIUM",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j8",
+      "competition": "J1",
+      "round": "第8節",
+      "date": "2026-09-19",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "FC東京",
+      "home": false,
+      "venue": "MUFGスタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j9",
+      "competition": "J1",
+      "round": "第9節",
+      "date": "2026-10-11",
+      "endDate": null,
+      "time": "16:00",
+      "opponent": "川崎フロンターレ",
+      "home": false,
+      "venue": "Uvanceとどろきスタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j10",
+      "competition": "J1",
+      "round": "第10節",
+      "date": "2026-10-17",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "柏レイソル",
+      "home": false,
+      "venue": "三協フロンテア柏スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j11",
+      "competition": "J1",
+      "round": "第11節",
+      "date": "2026-10-21",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "セレッソ大阪",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j12",
+      "competition": "J1",
+      "round": "第12節",
+      "date": "2026-10-25",
+      "endDate": null,
+      "time": "14:00",
+      "opponent": "横浜F・マリノス",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j13",
+      "competition": "J1",
+      "round": "第13節",
+      "date": "2026-10-31",
+      "endDate": null,
+      "time": "15:00",
+      "opponent": "ヴィッセル神戸",
+      "home": false,
+      "venue": "ノエビアスタジアム神戸",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j14",
+      "competition": "J1",
+      "round": "第14節",
+      "date": "2026-11-07",
+      "endDate": null,
+      "time": "14:00",
+      "opponent": "京都サンガF.C.",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j15",
+      "competition": "J1",
+      "round": "第15節",
+      "date": "2026-11-21",
+      "endDate": null,
+      "time": "14:00",
+      "opponent": "東京ヴェルディ",
+      "home": false,
+      "venue": "味の素スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j16",
+      "competition": "J1",
+      "round": "第16節",
+      "date": "2026-11-25",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "ジェフユナイテッド千葉",
+      "home": false,
+      "venue": "フクダ電子アリーナ",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j17",
+      "competition": "J1",
+      "round": "第17節",
+      "date": "2026-11-29",
+      "endDate": null,
+      "time": "15:00",
+      "opponent": "アビスパ福岡",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": "1–0"
+    },
+    {
+      "id": "j18",
+      "competition": "J1",
+      "round": "第18節",
+      "date": "2026-12-05",
+      "endDate": null,
+      "time": "14:00",
+      "opponent": "浦和レッズ",
+      "home": false,
+      "venue": "埼玉スタジアム2002",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j19",
+      "competition": "J1",
+      "round": "第19節",
+      "date": "2026-12-13",
+      "endDate": null,
+      "time": "15:00",
+      "opponent": "水戸ホーリーホック",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j20",
+      "competition": "J1",
+      "round": "第20節",
+      "date": "2026-12-19",
+      "endDate": null,
+      "time": "14:00",
+      "opponent": "サンフレッチェ広島",
+      "home": true,
+      "venue": "パロマ瑞穂スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j21",
+      "competition": "J1",
+      "round": "第21節",
+      "date": "2027-02-13",
+      "endDate": "2027-02-14",
+      "time": null,
+      "opponent": "FC東京",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j22",
+      "competition": "J1",
+      "round": "第22節",
+      "date": "2027-02-20",
+      "endDate": "2027-02-21",
+      "time": null,
+      "opponent": "アビスパ福岡",
+      "home": false,
+      "venue": "ベスト電器スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j23",
+      "competition": "J1",
+      "round": "第23節",
+      "date": "2027-02-27",
+      "endDate": "2027-02-28",
+      "time": null,
+      "opponent": "浦和レッズ",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j24",
+      "competition": "J1",
+      "round": "第24節",
+      "date": "2027-03-06",
+      "endDate": "2027-03-07",
+      "time": null,
+      "opponent": "ガンバ大阪",
+      "home": false,
+      "venue": "パナソニックスタジアム吹田",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j25",
+      "competition": "J1",
+      "round": "第25節",
+      "date": "2027-03-10",
+      "endDate": null,
+      "time": null,
+      "opponent": "V・ファーレン長崎",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j26",
+      "competition": "J1",
+      "round": "第26節",
+      "date": "2027-03-13",
+      "endDate": "2027-03-14",
+      "time": null,
+      "opponent": "FC町田ゼルビア",
+      "home": false,
+      "venue": "町田GIONスタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j27",
+      "competition": "J1",
+      "round": "第27節",
+      "date": "2027-03-20",
+      "endDate": "2027-03-21",
+      "time": null,
+      "opponent": "ヴィッセル神戸",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j28",
+      "competition": "J1",
+      "round": "第28節",
+      "date": "2027-04-03",
+      "endDate": "2027-04-04",
+      "time": null,
+      "opponent": "ファジアーノ岡山",
+      "home": false,
+      "venue": "JFE晴れの国スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j29",
+      "competition": "J1",
+      "round": "第29節",
+      "date": "2027-04-10",
+      "endDate": "2027-04-11",
+      "time": null,
+      "opponent": "鹿島アントラーズ",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j30",
+      "competition": "J1",
+      "round": "第30節",
+      "date": "2027-04-17",
+      "endDate": "2027-04-18",
+      "time": null,
+      "opponent": "清水エスパルス",
+      "home": false,
+      "venue": "IAIスタジアム日本平",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j31",
+      "competition": "J1",
+      "round": "第31節",
+      "date": "2027-04-24",
+      "endDate": "2027-04-25",
+      "time": null,
+      "opponent": "川崎フロンターレ",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j32",
+      "competition": "J1",
+      "round": "第32節",
+      "date": "2027-04-29",
+      "endDate": null,
+      "time": null,
+      "opponent": "横浜F・マリノス",
+      "home": false,
+      "venue": "日産スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j33",
+      "competition": "J1",
+      "round": "第33節",
+      "date": "2027-05-03",
+      "endDate": "2027-05-04",
+      "time": null,
+      "opponent": "ジェフユナイテッド千葉",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j34",
+      "competition": "J1",
+      "round": "第34節",
+      "date": "2027-05-09",
+      "endDate": null,
+      "time": null,
+      "opponent": "セレッソ大阪",
+      "home": false,
+      "venue": "YANMAR HANASAKA STADIUM",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j35",
+      "competition": "J1",
+      "round": "第35節",
+      "date": "2027-05-15",
+      "endDate": "2027-05-16",
+      "time": null,
+      "opponent": "柏レイソル",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j36",
+      "competition": "J1",
+      "round": "第36節",
+      "date": "2027-05-22",
+      "endDate": "2027-05-23",
+      "time": null,
+      "opponent": "水戸ホーリーホック",
+      "home": false,
+      "venue": "水戸信用金庫スタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j37",
+      "competition": "J1",
+      "round": "第37節",
+      "date": "2027-05-29",
+      "endDate": "2027-05-30",
+      "time": null,
+      "opponent": "京都サンガF.C.",
+      "home": false,
+      "venue": "サンガスタジアム",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "j38",
+      "competition": "J1",
+      "round": "第38節",
+      "date": "2027-06-06",
+      "endDate": null,
+      "time": null,
+      "opponent": "東京ヴェルディ",
+      "home": true,
+      "venue": "未定",
+      "stream": "DAZN",
+      "score": null
+    },
+    {
+      "id": "c0",
+      "competition": "天皇杯",
+      "round": "2回戦",
+      "date": "2026-08-26",
+      "endDate": null,
+      "time": "18:30",
+      "opponent": "ガイナーレ鳥取",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": null,
+      "score": null
+    },
+    {
+      "id": "c1",
+      "competition": "ルヴァン杯",
+      "round": "2回戦",
+      "date": "2026-09-29",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "ギラヴァンツ北九州",
+      "home": false,
+      "venue": "ミクニワールドスタジアム北九州",
+      "stream": null,
+      "score": null
+    },
+    {
+      "id": "c2",
+      "competition": "ルヴァン杯",
+      "round": "3回戦",
+      "date": "2026-10-14",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "ファジアーノ岡山",
+      "home": true,
+      "venue": "岐阜メモリアルセンター（詳細要確認）",
+      "stream": null,
+      "score": null
+    },
+    {
+      "id": "c3",
+      "competition": "ルヴァン杯",
+      "round": "4回戦",
+      "date": "2026-10-28",
+      "endDate": null,
+      "time": "19:00",
+      "opponent": "浦和レッズ",
+      "home": true,
+      "venue": "豊田スタジアム",
+      "stream": null,
+      "score": null
+    }
+  ],
+  "players": [
+    {
+      "number": 1,
+      "name": "シュミット ダニエル",
+      "position": "GK"
+    },
+    {
+      "number": 16,
+      "name": "武田 洋平",
+      "position": "GK"
+    },
+    {
+      "number": 35,
+      "name": "ピサノ アレクサンドレ幸冬堀尾",
+      "position": "GK"
+    },
+    {
+      "number": 36,
+      "name": "萩 裕陽",
+      "position": "GK"
+    },
+    {
+      "number": 2,
+      "name": "野上 結貴",
+      "position": "DF"
+    },
+    {
+      "number": 3,
+      "name": "佐藤 瑶大",
+      "position": "DF"
+    },
+    {
+      "number": 13,
+      "name": "藤井 陽也",
+      "position": "DF"
+    },
+    {
+      "number": 37,
+      "name": "久保 遥夢",
+      "position": "DF"
+    },
+    {
+      "number": 55,
+      "name": "徳元 悠平",
+      "position": "DF"
+    },
+    {
+      "number": 70,
+      "name": "原 輝綺",
+      "position": "DF"
+    },
+    {
+      "number": 7,
+      "name": "和泉 竜司",
+      "position": "MF"
+    },
+    {
+      "number": 9,
+      "name": "浅野 雄也",
+      "position": "MF"
+    },
+    {
+      "number": 14,
+      "name": "森島 司",
+      "position": "MF"
+    },
+    {
+      "number": 15,
+      "name": "稲垣 祥",
+      "position": "MF"
+    },
+    {
+      "number": 17,
+      "name": "内田 宅哉",
+      "position": "MF"
+    },
+    {
+      "number": 19,
+      "name": "甲田 英將",
+      "position": "MF"
+    },
+    {
+      "number": 27,
+      "name": "中山 克広",
+      "position": "MF"
+    },
+    {
+      "number": 31,
+      "name": "高嶺 朋樹",
+      "position": "MF"
+    },
+    {
+      "number": 33,
+      "name": "菊地 泰智",
+      "position": "MF"
+    },
+    {
+      "number": 41,
+      "name": "小野 雅史",
+      "position": "MF"
+    },
+    {
+      "number": 58,
+      "name": "小屋松 知哉",
+      "position": "MF"
+    },
+    {
+      "number": 10,
+      "name": "マテウス カストロ",
+      "position": "FW"
+    },
+    {
+      "number": 11,
+      "name": "山岸 祐也",
+      "position": "FW"
+    },
+    {
+      "number": 18,
+      "name": "永井 謙佑",
+      "position": "FW"
+    },
+    {
+      "number": 22,
+      "name": "木村 勇大",
+      "position": "FW"
+    },
+    {
+      "number": 25,
+      "name": "マルクスヴィニシウス",
+      "position": "FW"
+    },
+    {
+      "number": 30,
+      "name": "杉浦 駿吾",
+      "position": "FW"
+    }
+  ],
+  "standings": [
+    {
+      "team": "FC東京",
+      "points": 38,
+      "played": 17,
+      "gd": 28
+    },
+    {
+      "team": "柏",
+      "points": 34,
+      "played": 16,
+      "gd": 12
+    },
+    {
+      "team": "町田",
+      "points": 33,
+      "played": 16,
+      "gd": 23
+    },
+    {
+      "team": "広島",
+      "points": 32,
+      "played": 17,
+      "gd": 20
+    },
+    {
+      "team": "神戸",
+      "points": 30,
+      "played": 16,
+      "gd": 10
+    },
+    {
+      "team": "川崎F",
+      "points": 28,
+      "played": 17,
+      "gd": 5
+    },
+    {
+      "team": "横浜FM",
+      "points": 27,
+      "played": 17,
+      "gd": 7
+    },
+    {
+      "team": "鹿島",
+      "points": 25,
+      "played": 16,
+      "gd": 5
+    },
+    {
+      "team": "岡山",
+      "points": 24,
+      "played": 17,
+      "gd": -3
+    },
+    {
+      "team": "浦和",
+      "points": 23,
+      "played": 17,
+      "gd": -8
+    },
+    {
+      "team": "京都",
+      "points": 22,
+      "played": 16,
+      "gd": 0
+    },
+    {
+      "team": "名古屋",
+      "points": 21,
+      "played": 17,
+      "gd": -6
+    },
+    {
+      "team": "水戸",
+      "points": 18,
+      "played": 17,
+      "gd": -11
+    },
+    {
+      "team": "清水",
+      "points": 18,
+      "played": 17,
+      "gd": -14
+    },
+    {
+      "team": "C大阪",
+      "points": 18,
+      "played": 17,
+      "gd": -15
+    },
+    {
+      "team": "千葉",
+      "points": 16,
+      "played": 17,
+      "gd": -10
+    },
+    {
+      "team": "G大阪",
+      "points": 15,
+      "played": 16,
+      "gd": -8
+    },
+    {
+      "team": "東京V",
+      "points": 15,
+      "played": 17,
+      "gd": -14
+    },
+    {
+      "team": "長崎",
+      "points": 14,
+      "played": 17,
+      "gd": -7
+    },
+    {
+      "team": "福岡",
+      "points": 8,
+      "played": 17,
+      "gd": -14
+    }
+  ],
+  "transfers": [],
+  "sources": [
+    {
+      "name": "名古屋グランパス公式",
+      "url": "https://nagoya-grampus.jp/",
+      "note": "ニュース・試合日程・選手一覧（手動確認）"
+    },
+    {
+      "name": "Jリーグ公式",
+      "url": "https://www.jleague.jp/j1/standings/2026-27/",
+      "note": "順位表・試合結果"
+    },
+    {
+      "name": "日本サッカー協会",
+      "url": "https://www.jfa.jp/",
+      "note": "天皇杯等の確認先"
+    }
+  ]
+}
