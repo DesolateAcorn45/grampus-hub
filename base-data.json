@@ -36,7 +36,9 @@
       "title": "浦和とのアウェイ戦に向けた案内",
       "summary": "12月5日、埼玉スタジアム2002でJ1第18節を開催予定。",
       "source": "クラブ公式",
-      "url": "https://nagoya-grampus.jp/"
+      "url": "https://nagoya-grampus.jp/",
+      "relatedUrl": "https://www.jleague.jp/match/j1/2026/120503/",
+      "relatedLabel": "Jリーグ公式・試合詳細"
     },
     {
       "id": "n5",
@@ -54,7 +56,7 @@
       "title": "福岡戦は1–0で勝利",
       "summary": "J1第17節、名古屋はホームで福岡に1–0で勝利しました。",
       "source": "Jリーグ公式",
-      "url": "https://www.jleague.jp/"
+      "url": "https://www.jleague.jp/match/j1/2026/112904/"
     }
   ],
   "fixtures": [

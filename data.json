@@ -44,7 +44,9 @@
       "source": "クラブ公式",
       "url": "https://nagoya-grampus.jp/",
       "checked": "2026-12-03",
-      "level": "公式発表"
+      "level": "公式発表",
+      "relatedUrl": "https://www.jleague.jp/match/j1/2026/120503/",
+      "relatedLabel": "Jリーグ公式・試合詳細"
     },
     {
       "id": "n5",
@@ -64,7 +66,7 @@
       "title": "福岡戦は1–0で勝利",
       "summary": "J1第17節、名古屋はホームで福岡に1–0で勝利しました。",
       "source": "Jリーグ公式",
-      "url": "https://www.jleague.jp/",
+      "url": "https://www.jleague.jp/match/j1/2026/112904/",
       "checked": "2026-12-03",
       "level": "公式発表"
     }
